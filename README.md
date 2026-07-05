@@ -1,6 +1,6 @@
-# Aura Notes - Full Stack Notes Application
+# Notes Nest - Full Stack Notes Application
 
-Aura Notes is a premium, modern full-stack notes application built with React, Node.js, Express, and MongoDB. It features a responsive layout, clean architecture, reusable components, and a robust dual-database fallback system.
+Notes Nest is a premium, modern full-stack notes application built with React, Node.js, Express, and MongoDB. It features a responsive layout, clean architecture, reusable components, and a robust dual-database fallback system.
 
 ---
 

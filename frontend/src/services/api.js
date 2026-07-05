@@ -11,13 +11,13 @@ const apiClient = axios.create({
 
 // Helper for Local Storage mock database
 const getLocalStorageNotes = () => {
-  const notes = localStorage.getItem('aura_notes_fallback');
+  const notes = localStorage.getItem('notes_nest_fallback');
   if (!notes) {
     // Default seed notes for Local Storage
     const defaultNotes = [
       {
         _id: 'local_1',
-        title: "💡 Welcome to Aura Notes (Offline Mode)",
+        title: "💡 Welcome to Notes Nest (Offline Mode)",
         description: "It looks like the backend server is offline or MongoDB is not running, so we've automatically enabled Local Storage fallback mode!\n\nAll your notes will be saved directly inside your browser's local storage. Once you start the backend server, refresh to sync automatically.",
         category: "System",
         color: "#cba6f7",
@@ -38,14 +38,14 @@ const getLocalStorageNotes = () => {
         updatedAt: new Date(Date.now() - 3600000).toISOString()
       }
     ];
-    localStorage.setItem('aura_notes_fallback', JSON.stringify(defaultNotes));
+    localStorage.setItem('notes_nest_fallback', JSON.stringify(defaultNotes));
     return defaultNotes;
   }
   return JSON.parse(notes);
 };
 
 const saveLocalStorageNotes = (notes) => {
-  localStorage.setItem('aura_notes_fallback', JSON.stringify(notes));
+  localStorage.setItem('notes_nest_fallback', JSON.stringify(notes));
 };
 
 // State flag to inform components if they're in offline fallback mode

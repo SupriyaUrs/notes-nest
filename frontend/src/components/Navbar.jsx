@@ -32,7 +32,7 @@ const Navbar = ({ searchQuery = '', setSearchQuery = () => {} }) => {
       <div className="container nav-content">
         <Link to="/" className="logo-section">
           <span className="logo-icon">📝</span>
-          <span className="logo-text">Aura Notes</span>
+          <span className="logo-text">Notes Nest</span>
         </Link>
 
         <div className="search-bar-container">
