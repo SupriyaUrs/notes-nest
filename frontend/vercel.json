@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://notes-nest-backend.onrender.com/api/:path*"
+      "destination": "https://backend-lyart-nine-59.vercel.app/api/:path*"
     },
     {
       "source": "/(.*)",
