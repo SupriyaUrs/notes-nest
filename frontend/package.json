@@ -17,6 +17,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.0",
+    "vercel": "^54.20.1",
     "vite": "^5.2.11"
   }
 }

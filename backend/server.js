@@ -50,3 +50,5 @@ app.listen(PORT, () => {
   console.log(`[Server] Express server running on port: ${PORT}`);
   console.log(`[Server] Environment: ${process.env.NODE_ENV || 'development'}`);
 });
+
+export default app;
